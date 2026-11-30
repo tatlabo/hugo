@@ -1,3 +1,5 @@
+github.com/bep/hugo-mod-misc/common-partials v0.2.0 h1:BzWVSQ5oXLUfK0pNi0xldZ9oFnGujTdQmg8fWSPigbI=
+github.com/bep/hugo-mod-misc/common-partials v0.2.0/go.mod h1:lw2586uqPfye9yTYgSyvZwU3dfpZcjDXmIOJeR4D6O0=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/go-echarts/go-echarts/v2 v2.7.1 h1:fG7UXb+M4VT7pIipVFoEKE4IZpnC9+QX5WmpH3MTzCk=

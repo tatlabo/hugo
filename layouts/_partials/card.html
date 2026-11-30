@@ -2,19 +2,19 @@
   <a href="{{ .slug }}" class="href-image">
     {{- $page := site.GetPage .slug -}}
     {{- if $page -}}
-      {{- $img := $page.Resources.GetMatch .image -}}
-      {{- if $img -}}
-        {{- $webpSmall := $img.Process "resize 576x webp" -}}
-        {{- $webp := $img.Process "webp" -}}
+    {{- $img := $page.Resources.GetMatch .image -}}
+    {{- if $img -}}
+    {{- $webpSmall := $img.Process "resize 576x webp" -}}
+    {{- $webp := $img.Process "webp" -}}
     <picture>
       <source srcset="{{ $webpSmall.RelPermalink }}" type="image/webp">
       <img src="{{ $img.RelPermalink }}" alt="{{ .name }}" loading="lazy">
     </picture>
-      {{- else -}}
+    {{- else -}}
     <picture>
       <img src="/{{ .slug }}/{{ .image }}" alt="{{ .name }}" loading="lazy">
     </picture>
-      {{- end -}}
+    {{- end -}}
     {{- else -}}
     <picture>
       <img src="/{{ .slug }}/{{ .image }}" alt="{{ .name }}" loading="lazy">

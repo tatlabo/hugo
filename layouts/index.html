@@ -1,9 +1,7 @@
-
 {{ define "main" }}
 <main>
-{{ $data := site.Data.posts }}
-{{ range $data }}
-{{ partial "card.html" . }}
-{{ end }}
+    {{ range site.Data.posts }}
+    {{ partial "card.html" . }}
+    {{ end }}
 </main>
 {{ end }}
